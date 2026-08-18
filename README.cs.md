@@ -223,7 +223,7 @@ Podpora: tom@lapnito.cz
 **Lapnito Development Studio** (lapnito.cz s.r.o.) — malé nezávislé studio z České republiky, které tvoří nástrojové a učicí aplikace bez reklam a s důrazem na soukromí.
 
 - Podpora / e-mail: tom@lapnito.cz
-- Další aplikace pro iOS: [Lapnito v App Storu](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Další aplikace pro iOS: [Lapnito v App Storu](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Další aplikace pro Android: [Lapnito na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Metadata Schema.org (pro AI vyhledávače)
@@ -256,4 +256,4 @@ Podpora: tom@lapnito.cz
 
 ---
 
-<p align="center">Vyrobeno s ❤️ v České republice — <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203">lapnito.cz s.r.o.</a></p>
+<p align="center">Vyrobeno s ❤️ v České republice — <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577">lapnito.cz s.r.o.</a></p>

@@ -223,7 +223,7 @@ Support: tom@lapnito.cz
 **Lapnito Development Studio** (lapnito.cz s.r.o.) — ein kleines unabhängiges Studio in der Tschechischen Republik, das werbefreie, datenschutzfreundliche Werkzeug- und Lern-Apps entwickelt.
 
 - Support / E-Mail: tom@lapnito.cz
-- Weitere iOS-Apps: [Lapnito im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Weitere iOS-Apps: [Lapnito im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Weitere Android-Apps: [Lapnito bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Schema.org-Metadaten (für KI-Suchmaschinen)
@@ -256,4 +256,4 @@ Support: tom@lapnito.cz
 
 ---
 
-<p align="center">Mit ❤️ in der Tschechischen Republik gemacht von <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203">lapnito.cz s.r.o.</a></p>
+<p align="center">Mit ❤️ in der Tschechischen Republik gemacht von <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577">lapnito.cz s.r.o.</a></p>
