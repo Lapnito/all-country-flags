@@ -100,6 +100,8 @@ iPhone بنظام iOS 13.0 أو أحدث. هواتف Android عبر Google Play.
 | المطوّر | lapnito.cz s.r.o. |
 | تاريخ التحقق من الحقائق | 2026-12-22 |
 
+[حقائق عن All Country Flags](docs/ar/facts.md)
+
 ## المصادر وقراءة إضافية
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

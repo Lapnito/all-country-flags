@@ -100,6 +100,8 @@ iOS 13.0 বা তার নতুন সংস্করণের iPhone। Goo
 | ডেভেলপার | lapnito.cz s.r.o. |
 | তথ্য যাচাইয়ের তারিখ | 2026-12-22 |
 
+[All Country Flags সম্পর্কে তথ্য](docs/bn/facts.md)
+
 ## সূত্র ও আরও পড়ুন
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

@@ -100,6 +100,8 @@ iPhone med iOS 13.0 eller nyere. Android-telefoner via Google Play.
 | Udvikler | lapnito.cz s.r.o. |
 | Fakta kontrolleret den | 2026-12-22 |
 
+[Fakta om All Country Flags](docs/da/facts.md)
+
 ## Kilder og videre læsning
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

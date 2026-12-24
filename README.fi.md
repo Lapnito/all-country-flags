@@ -100,6 +100,8 @@ iPhone, jossa on iOS 13.0 tai uudempi. Android-puhelimet Google Playn kautta.
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
 
+[Tietoja: All Country Flags](docs/fi/facts.md)
+
 ## Lähteet ja lisälukemista
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

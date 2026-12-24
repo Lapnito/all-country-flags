@@ -142,7 +142,7 @@ The world heat map colours every country by your mastery level, and the app surf
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/all-country-flags-quiz-learn-254-flags-capitals) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 

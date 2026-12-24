@@ -100,6 +100,8 @@ iPhone με iOS 13.0 ή νεότερο. Τηλέφωνα Android μέσω Google
 | Δημιουργός | lapnito.cz s.r.o. |
 | Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
 
+[Στοιχεία για το All Country Flags](docs/el/facts.md)
+
 ## Πηγές και περαιτέρω ανάγνωση
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)
