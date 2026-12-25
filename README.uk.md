@@ -100,6 +100,8 @@ iPhone з iOS 13.0 або новішою. Телефони Android через Go
 | Розробник | lapnito.cz s.r.o. |
 | Факти перевірено | 2026-12-22 |
 
+[Факти про All Country Flags](docs/uk/facts.md)
+
 ## Джерела та додаткові матеріали
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

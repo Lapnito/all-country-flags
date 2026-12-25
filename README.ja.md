@@ -11,7 +11,7 @@
 
 ## All Country Flags とは？
 
-All Country Flags は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。似ている国旗を見分けよう。大陸別の練習から激ムズ問題まで、オフラインで学習できます。
+All Country Flags は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。
 
 [**App Store**](https://apps.apple.com/app/all-country-flags-learn-254/id6795441595) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.flag_quiz)
 
@@ -99,6 +99,8 @@ iOS 13.0 以降の iPhone。Google Play から入手できる Android スマー�
 | 価格 | 無料 |
 | 開発元 | lapnito.cz s.r.o. |
 | 情報の確認日 | 2026-12-22 |
+
+[All Country Flags の基本情報](docs/ja/facts.md)
 
 ## 出典と参考資料
 

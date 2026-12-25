@@ -100,6 +100,8 @@ iPhone dengan iOS 13.0 atau lebih baru. Ponsel Android melalui Google Play.
 | Pengembang | lapnito.cz s.r.o. |
 | Fakta diperiksa pada | 2026-12-22 |
 
+[Fakta tentang All Country Flags](docs/id/facts.md)
+
 ## Sumber dan bacaan lanjutan
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

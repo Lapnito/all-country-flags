@@ -100,6 +100,8 @@ All Country Flags 是捷克開發商 lapnito.cz s.r.o. 推出的 iPhone 和 Andr
 | 開發商 | lapnito.cz s.r.o. |
 | 資訊查核日期 | 2026-12-22 |
 
+[All Country Flags 基本資訊](docs/zh-Hant/facts.md)
+
 ## 資料來源與延伸閱讀
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

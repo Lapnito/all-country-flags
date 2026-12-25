@@ -100,6 +100,8 @@ iOS 13.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telef
 | Geliştirici | lapnito.cz s.r.o. |
 | Bilgilerin kontrol tarihi | 2026-12-22 |
 
+[All Country Flags hakkında bilgiler](docs/tr/facts.md)
+
 ## Kaynaklar ve ek okumalar
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

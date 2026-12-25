@@ -100,6 +100,8 @@ iPhone с iOS 13.0 или новее. Телефоны Android через Google
 | Разработчик | lapnito.cz s.r.o. |
 | Факты проверены | 2026-12-22 |
 
+[Факты о All Country Flags](docs/ru/facts.md)
+
 ## Источники и дополнительные материалы
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

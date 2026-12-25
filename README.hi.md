@@ -100,6 +100,8 @@ iOS 13.0 या उससे नए वर्शन वाला iPhone। Googl
 | डेवलपर | lapnito.cz s.r.o. |
 | तथ्य जाँचने की तारीख | 2026-12-22 |
 
+[All Country Flags के बारे में तथ्य](docs/hi/facts.md)
+
 ## स्रोत और आगे पढ़ें
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

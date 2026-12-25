@@ -100,6 +100,8 @@ iPhone com iOS 13.0 ou posterior. Celulares Android pelo Google Play.
 | Desenvolvedor | lapnito.cz s.r.o. |
 | Dados verificados em | 2026-12-22 |
 
+[Dados sobre All Country Flags](docs/pt-BR/facts.md)
+
 ## Fontes e leitura adicional
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

@@ -100,6 +100,8 @@ iPhone z systemem iOS 13.0 lub nowszym. Telefony z Androidem przez Google Play.
 | Deweloper | lapnito.cz s.r.o. |
 | Fakty sprawdzono dnia | 2026-12-22 |
 
+[Fakty o aplikacji All Country Flags](docs/pl/facts.md)
+
 ## Źródła i dalsza lektura
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

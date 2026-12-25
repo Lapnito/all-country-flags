@@ -100,6 +100,8 @@ iOS 13.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone। Google Play ਰਾਹੀ�
 | ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
 | ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
 
+[All Country Flags ਬਾਰੇ ਤੱਥ](docs/pa/facts.md)
+
 ## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

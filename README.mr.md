@@ -100,6 +100,8 @@ iOS 13.0 किंवा नवीन आवृत्ती असलेला i
 | डेव्हलपर | lapnito.cz s.r.o. |
 | तथ्ये तपासल्याची तारीख | 2026-12-22 |
 
+[All Country Flags बद्दल तथ्ये](docs/mr/facts.md)
+
 ## स्रोत आणि अधिक वाचन
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

@@ -100,6 +100,8 @@ iOS 13.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
 | 개발사 | lapnito.cz s.r.o. |
 | 정보 확인일 | 2026-12-22 |
 
+[All Country Flags 기본 정보](docs/ko/facts.md)
+
 ## 출처 및 참고 자료
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

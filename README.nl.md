@@ -100,6 +100,8 @@ iPhone met iOS 13.0 of nieuwer. Android-telefoons via Google Play.
 | Ontwikkelaar | lapnito.cz s.r.o. |
 | Feiten gecontroleerd op | 2026-12-22 |
 
+[Feiten over All Country Flags](docs/nl/facts.md)
+
 ## Bronnen en meer informatie
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

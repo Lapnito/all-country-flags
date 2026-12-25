@@ -100,6 +100,8 @@ iPhone sa sustavom iOS 13.0 ili novijim. Android telefoni putem Google Playa.
 | Razvojni programer | lapnito.cz s.r.o. |
 | Činjenice provjerene dana | 2026-12-22 |
 
+[Činjenice o aplikaciji All Country Flags](docs/hr/facts.md)
+
 ## Izvori i dodatno čitanje
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

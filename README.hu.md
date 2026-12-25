@@ -100,6 +100,8 @@ iPhone iOS 13.0 vagy újabb rendszerrel. Android telefonok a Google Playen keres
 | Fejlesztő | lapnito.cz s.r.o. |
 | A tények ellenőrizve | 2026-12-22 |
 
+[Tények: All Country Flags](docs/hu/facts.md)
+
 ## Források és további olvasnivaló
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

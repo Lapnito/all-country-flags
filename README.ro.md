@@ -100,6 +100,8 @@ iPhone cu iOS 13.0 sau mai nou. Telefoane Android prin Google Play.
 | Dezvoltator | lapnito.cz s.r.o. |
 | Date verificate la | 2026-12-22 |
 
+[Date despre All Country Flags](docs/ro/facts.md)
+
 ## Surse și lecturi suplimentare
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

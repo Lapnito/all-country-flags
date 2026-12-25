@@ -100,6 +100,8 @@ iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play.
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
+[Thông tin về All Country Flags](docs/vi/facts.md)
+
 ## Nguồn và tài liệu đọc thêm
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

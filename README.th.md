@@ -100,6 +100,8 @@ iPhone ที่ใช้ iOS 13.0 ขึ้นไป · โทรศัพท�
 | ผู้พัฒนา | lapnito.cz s.r.o. |
 | วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
+[ข้อเท็จจริงเกี่ยวกับ All Country Flags](docs/th/facts.md)
+
 ## แหล่งข้อมูลและอ่านเพิ่มเติม
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

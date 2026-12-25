@@ -100,6 +100,8 @@ iOS 13.0 அல்லது புதிய பதிப்பு கொண்�
 | டெவலப்பர் | lapnito.cz s.r.o. |
 | தகவல்கள் சரிபார்க்கப்பட்ட தேதி | 2026-12-22 |
 
+[All Country Flags பற்றிய தகவல்கள்](docs/ta/facts.md)
+
 ## ஆதாரங்களும் கூடுதல் வாசிப்பும்
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

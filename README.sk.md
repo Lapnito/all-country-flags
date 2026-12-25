@@ -100,6 +100,8 @@ iPhone so systémom iOS 13.0 alebo novším. Telefóny s Androidom cez Google Pl
 | Vývojár | lapnito.cz s.r.o. |
 | Fakty overené dňa | 2026-12-22 |
 
+[Fakty o aplikácii All Country Flags](docs/sk/facts.md)
+
 ## Zdroje a ďalšie čítanie
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)

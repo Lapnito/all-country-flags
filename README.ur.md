@@ -100,6 +100,8 @@ iOS 13.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Andr
 | ڈویلپر | lapnito.cz s.r.o. |
 | حقائق کی جانچ کی تاریخ | 2026-12-22 |
 
+[All Country Flags کے بارے میں حقائق](docs/ur/facts.md)
+
 ## ذرائع اور مزید مطالعہ
 
 - [United Nations: Member States](https://www.un.org/en/about-us/member-states)
